@@ -1,0 +1,13 @@
+<resources>
+    <!-- Atributos de tema customizados: cada estilo (Claro/Escuro/Azul) atribui
+         seus próprios valores a eles, e o app inteiro (layouts, drawables e
+         código Kotlin) lê o valor resolvido em tempo de execução via ?attr/... -->
+    <attr name="corFundoApp" format="color" />
+    <attr name="corFundoCard" format="color" />
+    <attr name="corTextoApp" format="color" />
+    <attr name="corTextoSecundario" format="color" />
+    <attr name="corBordaPadrao" format="color" />
+    <attr name="corDestaqueSelecao" format="color" />
+    <attr name="corFundoBotaoCircular" format="color" />
+    <attr name="corBotaoHover" format="color" />
+</resources>

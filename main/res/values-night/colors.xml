@@ -1,0 +1,11 @@
+<resources>
+    <color name="fundo_app">#121212</color>
+    <color name="fundo_card">#1E1E1E</color>
+    <color name="texto_app">#F2F2F2</color>
+    <color name="texto_secundario">#9AA0A6</color>
+    <color name="borda_padrao">#2C2C2C</color>
+    <color name="colorPrimary">#64B5F6</color>
+    <color name="colorPrimaryDark">#42A5F5</color>
+    <color name="corDestaqueSelecao">#FFD54F</color>
+    <color name="fundo_botao_circular">#26FFFFFF</color>
+</resources>
